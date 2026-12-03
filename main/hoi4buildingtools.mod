@@ -1,7 +1,7 @@
-﻿version="7.0"
+﻿version="8.0"
 name="HOI4 Building Tools"
 path="mod/hoi4buildingtools/"
 tags={
 	"Utilities"
 }
-supported_version="1.19.*"
+supported_version="1.20.*"

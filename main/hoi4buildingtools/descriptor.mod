@@ -1,6 +1,6 @@
-version="7.0"
+version="8.0"
 tags={
 	"Utilities"
 }
 name="HOI4 Building Tools"
-supported_version="1.19.*"
+supported_version="1.20.*"
